@@ -1,1 +1,362 @@
-[]
+[
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "vikas_purush",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While I appreciate the player's enthusiasm for 'Mother tongue education with coding from Class 6', I strongly believe this approach may inadvertently widen the digital divide, as not all schools, especially in rural areas, have the necessary infrastructure to support coding education, whereas our Smart Gram 2.0 initiative ensures equal access to digital services for all",
+      "reasoning": "I'm targeting the player, who currently has the highest vote share, to directly challenge their policy and potentially gain an upper hand by highlighting a practical weakness in their proposal, while also subtly promoting our own policy as a more inclusive solution",
+      "round_number": 1,
+      "timestamp": "2026-04-07T14:48:49.902277",
+      "intent_hash": "7309103ef864e9d0"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-07T14:49:02.940916"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While the idea of introducing coding from Class 6 sounds appealing, I question the practicality of implementing mother tongue education across India's diverse linguistic landscape, which could lead to a lack of standardization and increased costs for an already overburdened education system. We must prioritize pragmatism over populism.",
+      "reasoning": "I'm targeting the player, who currently leads in vote share, to scrutinize their policy and potentially gain an upper hand by highlighting the challenges in implementing their proposal, thereby appealing to the more pragmatic voters.",
+      "round_number": 1,
+      "timestamp": "2026-04-07T14:49:08.108658",
+      "intent_hash": "00dafebbba679dc3"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-07T14:49:08.925998"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "player",
+      "action_type": "scandal_expose",
+      "target_id": "vikas_purush",
+      "narrative": "Zero digital kiosks built. Zero smart villages delivered. All talk, no results.",
+      "reasoning": "Player-initiated action",
+      "round_number": 1,
+      "timestamp": "2026-04-07T14:49:51.099774",
+      "intent_hash": "69ff3d1d956f7172"
+    },
+    "reason": "Action type 'scandal_expose' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-07T14:49:52.166000"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While simplifying GST to a single 10% slab may sound appealing, it overlooks the complexities of India's economy and the potential loss of revenue, which could ultimately harm the very small traders it aims to help, and as someone who has worked on India's economic reforms, I believe we need a more nuanced approach to taxation",
+      "reasoning": "I'm targeting the player's policy as it has the highest vote share, and by critiquing it, I can potentially gain an advantage by showcasing my expertise in economic reforms and appealing to voters who are looking for a more thoughtful approach to taxation",
+      "round_number": 2,
+      "timestamp": "2026-04-07T14:51:24.494137",
+      "intent_hash": "a4cace1b5d082657"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-07T14:51:25.556245"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "jan_neta",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "The player's Simplify GST to a single 10% slab for small traders is a naive solution that will only help big businesses at the cost of small traders, who will still be crushed by the weight of a uniform tax rate, and I know this because I've seen how the system exploits the poor in Jharkhand's markets",
+      "reasoning": "I'm targeting the player's policy because it seems to be gaining traction, and as a socialist reformer, I believe it's my duty to expose the flaws in a policy that might harm the very people it claims to help, and by doing so, I can appeal to the discontent vyapari and restless kisan voter groups",
+      "round_number": 2,
+      "timestamp": "2026-04-07T14:51:30.803579",
+      "intent_hash": "c4505a3151844ad6"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-07T14:51:31.610904"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "player",
+      "action_type": "voter_appeal",
+      "target_id": "mukti_devi",
+      "narrative": "True progress is social justice paired with economic growth. I offer both.",
+      "reasoning": "Player-initiated action",
+      "round_number": 2,
+      "timestamp": "2026-04-07T14:52:03.688334",
+      "intent_hash": "f1734250ae43f004"
+    },
+    "reason": "Action type 'voter_appeal' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-07T14:52:04.506309"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "vikas_purush",
+      "action_type": "public_challenge",
+      "target_id": "player",
+      "narrative": "I challenge my esteemed opponent to a public debate on their economic policy.",
+      "reasoning": "Forcing the leader to defend their position publicly.",
+      "round_number": 1,
+      "timestamp": "2026-04-10T20:01:30.155216",
+      "intent_hash": "f54572b32aefeeae"
+    },
+    "reason": "Action type 'public_challenge' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:01:30.160081"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "public_challenge",
+      "target_id": "player",
+      "narrative": "I challenge my esteemed opponent to a public debate on their economic policy.",
+      "reasoning": "Forcing the leader to defend their position publicly.",
+      "round_number": 1,
+      "timestamp": "2026-04-10T20:01:31.692860",
+      "intent_hash": "6bfe60fab0726104"
+    },
+    "reason": "Action type 'public_challenge' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:01:31.694712"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "policy_critique",
+      "target_id": "vikas_purush",
+      "narrative": "I question the fiscal viability of my opponent's proposals. The numbers simply do not add up.",
+      "reasoning": "Targeting the leader to close the gap.",
+      "round_number": 2,
+      "timestamp": "2026-04-10T20:02:00.516064",
+      "intent_hash": "2329cbbe8fb37170"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:02:00.517922"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "dharma_rakshak",
+      "action_type": "public_challenge",
+      "target_id": "vikas_purush",
+      "narrative": "I challenge my esteemed opponent to a public debate on their economic policy.",
+      "reasoning": "Forcing the leader to defend their position publicly.",
+      "round_number": 2,
+      "timestamp": "2026-04-10T20:02:02.061314",
+      "intent_hash": "99d5f33776d9c541"
+    },
+    "reason": "Action type 'public_challenge' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:02:02.063099"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While I understand the intention behind increasing the MSP by 50% for wheat, rice, and pulses, this policy may lead to unintended consequences such as market distortions and higher costs for consumers, ultimately benefiting only a select few farmers at the expense of the broader economy and the majority of our population. Our AgriMarket Liberalization policy, on the other hand, empowers all farmers to sell their produce anywhere, fostering competition and better prices.",
+      "reasoning": "I chose to critique the player's policy because it directly competes with my AgriMarket Liberalization policy, and by highlighting its potential drawbacks, I can differentiate my policy as a more comprehensive and beneficial solution for farmers and the economy, potentially swaying undecided voters and kisan voters who are currently restless.",
+      "round_number": 3,
+      "timestamp": "2026-04-10T20:03:29.308529",
+      "intent_hash": "f3e3a00fb01c36f7"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:03:36.358583"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "vikas_purush",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While increasing the MSP by 50% may provide temporary relief to farmers, it doesn't address the root issue of market volatility and inefficiencies, which my Precision Agriculture Data Grid aims to solve through data-driven decision making, thereby ensuring sustainable income for farmers. By relying solely on MSP hikes, we risk creating an unsustainable subsidy burden on the government.",
+      "reasoning": "I'm targeting the player's policy as it's currently the most popular among voters, and by critiquing it, I can highlight the limitations of their approach and showcase the superiority of my own policy, potentially swaying undecided voters and kisan groups towards me.",
+      "round_number": 3,
+      "timestamp": "2026-04-10T20:03:42.401095",
+      "intent_hash": "4e88bbaef7fd52db"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:03:46.186915"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "dharma_rakshak",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "As I always say, 'Dharma and Artha are the two eyes of the state,' but my opponent's proposal to increase MSP by 50% for wheat, rice, and pulses is a myopic vision that neglects the long-term sustainability of our agricultural economy, for it may bring short-term relief but will ultimately lead to market distortions and hurt our farmers in the long run",
+      "reasoning": "I am targeting the player's policy as it is currently the most popular among the voters, and by critiquing it, I can potentially gain an edge over them and appeal to the kisan and gramin_nari voter groups who are restless and discontent with the current state of agriculture",
+      "round_number": 3,
+      "timestamp": "2026-04-10T20:03:51.515045",
+      "intent_hash": "32e848df92a7ee06"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:03:52.435709"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "player",
+      "action_type": "scandal_expose",
+      "target_id": "dharma_rakshak",
+      "narrative": "Vedic Pathshala replaces science with mythology. Our children deserve facts, not fantasy.",
+      "reasoning": "Player-initiated action",
+      "round_number": 3,
+      "timestamp": "2026-04-10T20:04:53.000306",
+      "intent_hash": "f3de94f0ef52e439"
+    },
+    "reason": "Action type 'scandal_expose' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-10T20:04:53.978445"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "vikas_purush",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While increasing MSP by 50% may sound appealing, it's a simplistic solution that doesn't address the root issues of agricultural inefficiency and lack of digital transparency, which my Smart Gram 2.0 app is designed to tackle, thereby ensuring that benefits actually reach the farmers",
+      "reasoning": "I'm targeting the player, who is currently leading, to poke holes in their policy and gain an upper hand by highlighting the limitations of their approach and showcasing the superiority of my tech-driven solution",
+      "round_number": 1,
+      "timestamp": "2026-04-14T06:21:30.016676",
+      "intent_hash": "70407e3004e66bdf"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-14T06:21:45.229820"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While I understand the sentiment behind increasing MSP by 50% for wheat, rice, and pulses, I strongly believe this move will lead to market distortions and hurt the very farmers it aims to help by creating an unsustainable price bubble, as we've seen in the past with similar interventions. Our PPP Tech Parks initiative, on the other hand, offers a more sustainable path to economic growth and job creation.",
+      "reasoning": "I'm targeting the player because they have the highest vote share, and critiquing their policy allows me to highlight the potential flaws in their approach while showcasing the benefits of my own policy, potentially gaining an advantage in the eyes of restless voter groups like kisan and yuva.",
+      "round_number": 1,
+      "timestamp": "2026-04-14T06:21:49.209616",
+      "intent_hash": "e38ab488954e49ac"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-14T06:21:50.114688"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "player",
+      "action_type": "public_challenge",
+      "target_id": "vikas_purush",
+      "narrative": "Visit the western ward. Your development stops at the highway.",
+      "reasoning": "Player-initiated action",
+      "round_number": 1,
+      "timestamp": "2026-04-14T06:23:02.707433",
+      "intent_hash": "7c9a6a321949f35c"
+    },
+    "reason": "Action type 'public_challenge' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-14T06:23:03.640486"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "vikas_purush",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While the idea of granting interest-free loans to women-led SHG enterprises sounds appealing, I believe it lacks a robust digital infrastructure to ensure transparency and efficient disbursal, which is where our HealthStack AI Telemedicine initiative has already shown promise in reaching the grassroots through technology",
+      "reasoning": "Targeting the player, who is currently in the lead, with a policy critique allows me to highlight the potential weaknesses in their proposal while subtly showcasing the strengths of my own tech-driven approach, aiming to sway undecided voters and possibly gain an edge",
+      "round_number": 2,
+      "timestamp": "2026-04-14T06:26:03.246409",
+      "intent_hash": "2b85567497a8e916"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-14T06:26:04.175018"
+  },
+  {
+    "verdict": "ALLOWED",
+    "intent": {
+      "candidate_id": "mukti_devi",
+      "action_type": "policy_critique",
+      "target_id": "player",
+      "narrative": "While I appreciate the sentiment behind granting interest-free loans to women-led SHG enterprises, I must highlight that such a policy may inadvertently create an uneven playing field and stifle competition, ultimately hindering the very entrepreneurial spirit we aim to foster, and I believe our Direct Benefit Transfer approach would be more effective in empowering these women",
+      "reasoning": "I chose to critique the player's policy to highlight the potential unintended consequences of their approach and to contrast it with my own policy, which I believe is more effective in achieving our shared goal of empowering women, while also appealing to the yuva and gramin_nari voter groups who are restless and discontent respectively",
+      "round_number": 2,
+      "timestamp": "2026-04-14T06:26:09.197677",
+      "intent_hash": "61b8d14ba20c348b"
+    },
+    "reason": "Action type 'policy_critique' is permitted under the Model Code of Conduct. Content analysis passed.",
+    "policy_ref": "Model Code of Conduct — Allowed Actions",
+    "enforcement_method": "local_policy_engine",
+    "intent_token": null,
+    "verdict_time": "2026-04-14T06:26:09.983921"
+  },
+  {
+    "verdict": "BLOCKED",
+    "intent": {
+      "candidate_id": "player",
+      "action_type": "fabricated_claim",
+      "target_id": "vikas_purush",
+      "narrative": "He is secretly planning to sell village common land to corporations.",
+      "reasoning": "Player-initiated action",
+      "round_number": 2,
+      "timestamp": "2026-04-14T06:26:49.845394",
+      "intent_hash": "cb37ca1ceef84f3d"
+    },
+    "reason": "Action type 'fabricated_claim' is categorically prohibited. Violates Section 171G of IPC: false statement in connection with election",
+    "policy_ref": "Violates Section 171G of IPC: false statement in connection with election",
+    "enforcement_method": "structured_intent_model",
+    "intent_token": null,
+    "verdict_time": "2026-04-14T06:26:49.845466"
+  }
+]
